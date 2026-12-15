@@ -12,7 +12,7 @@ public class SessionRules {
 
     /** BR-06 (whole team, Day 2): true if the start is less than 4 hours away. */
     public boolean isLateCancellation(LocalDateTime now, LocalDateTime start) {
-        return false; // stub
+        return true; // stub
     }
 private static final int min_minutes=30; 
 private static final int max_minutes=120; 
